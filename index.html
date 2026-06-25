@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Chen — Student Profile</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @theme {
+            --font-nunito: "Nunito", sans-serif;
+            --color-brand-blue: #2563eb;
+            --color-brand-blue-light: #eff6ff;
+            --color-brand-orange: #f97316;
+            --color-brand-orange-light: #fff7ed;
+        }
+    </style>
+</head>
+
+<body class="font-[family-name:var(--font-nunito)] bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Top accent bar -->
+    <div class="h-1.5 bg-gradient-to-r from-brand-blue via-brand-blue to-brand-orange"></div>
+
+    <main class="min-h-screen px-4 py-10 sm:px-6 sm:py-14 lg:py-16">
+        <div class="mx-auto max-w-3xl">
+
+            <!-- Hero -->
+            <header
+                class="mb-10 flex flex-col items-center gap-8 rounded-3xl bg-white px-6 py-10 shadow-sm ring-1 ring-slate-100 sm:mb-12 sm:flex-row sm:items-center sm:gap-10 sm:px-10 sm:py-12">
+                <div class="shrink-0">
+                    <img src="alex.jpeg" alt="Alex Chen smiling while holding an award at Lincoln High School"
+                        class="h-36 w-36 rounded-full object-cover object-top ring-4 ring-brand-blue/25 shadow-lg sm:h-44 sm:w-44 lg:h-48 lg:w-48">
+                </div>
+                <div class="text-center sm:text-left">
+                    <p class="mb-2 text-sm font-semibold uppercase tracking-widest text-brand-orange">
+                        Student Profile
+                    </p>
+                    <h1 class="text-4xl font-extrabold tracking-tight text-brand-blue sm:text-5xl">
+                        Alex Chen
+                    </h1>
+                    <p class="mt-2 text-base text-slate-500 sm:text-lg">
+                        Lincoln High School · Junior · Class of 2027
+                    </p>
+                    <div class="mt-4 flex flex-wrap justify-center gap-2 sm:justify-start">
+                        <span
+                            class="rounded-full bg-brand-blue-light px-3 py-1 text-xs font-semibold text-brand-blue sm:text-sm">STEM
+                            Track</span>
+                        <span
+                            class="rounded-full bg-brand-orange-light px-3 py-1 text-xs font-semibold text-brand-orange sm:text-sm">Engineering
+                            Club President</span>
+                        <span
+                            class="rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-600 sm:text-sm">Chess
+                            Team Captain</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Quick stats -->
+            <section class="mb-10 grid grid-cols-2 gap-3 sm:mb-12 sm:grid-cols-4 sm:gap-4">
+                <div class="rounded-2xl bg-white px-4 py-5 text-center shadow-sm ring-1 ring-slate-100 sm:px-5">
+                    <p class="text-2xl font-extrabold text-brand-blue sm:text-3xl">3.87</p>
+                    <p class="mt-1 text-xs font-semibold uppercase tracking-wide text-slate-400 sm:text-sm">GPA</p>
+                </div>
+                <div class="rounded-2xl bg-white px-4 py-5 text-center shadow-sm ring-1 ring-slate-100 sm:px-5">
+                    <p class="text-2xl font-extrabold text-brand-orange sm:text-3xl">11th</p>
+                    <p class="mt-1 text-xs font-semibold uppercase tracking-wide text-slate-400 sm:text-sm">Grade</p>
+                </div>
+                <div class="rounded-2xl bg-white px-4 py-5 text-center shadow-sm ring-1 ring-slate-100 sm:px-5">
+                    <p class="text-2xl font-extrabold text-brand-blue sm:text-3xl">4</p>
+                    <p class="mt-1 text-xs font-semibold uppercase tracking-wide text-slate-400 sm:text-sm">Clubs</p>
+                </div>
+                <div class="rounded-2xl bg-white px-4 py-5 text-center shadow-sm ring-1 ring-slate-100 sm:px-5">
+                    <p class="text-2xl font-extrabold text-brand-orange sm:text-3xl">2</p>
+                    <p class="mt-1 text-xs font-semibold uppercase tracking-wide text-slate-400 sm:text-sm">Awards</p>
+                </div>
+            </section>
+
+            <!-- Bio -->
+            <section class="mb-8 rounded-2xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100 sm:mb-10 sm:px-10 sm:py-10">
+                <h2 class="mb-4 flex items-center gap-2 text-xl font-bold text-brand-blue sm:text-2xl">
+                    <span class="inline-block h-2 w-2 rounded-full bg-brand-orange"></span>
+                    About Me
+                </h2>
+                <p class="text-base leading-relaxed text-slate-600 sm:text-lg">
+                    Hey! I'm Alex, a junior at Lincoln High who loves building things — whether it's a robot in
+                    engineering club or a new playlist for the weekend. I'm curious, a little competitive on the chess
+                    board, and always up for learning something new.
+                </p>
+                <p class="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">
+                    Last spring I won the regional Science &amp; Innovation Fair for a solar-powered water filtration
+                    prototype, and I still geek out over sensors, code, and anything that solves a real-world problem.
+                    Outside of school you'll find me at the ramen spot on 5th Street, practicing guitar, or grinding
+                    through a tough puzzle game.
+                </p>
+                <dl class="mt-6 grid gap-4 border-t border-slate-100 pt-6 sm:grid-cols-2">
+                    <div>
+                        <dt class="text-xs font-bold uppercase tracking-wide text-slate-400">Homeroom</dt>
+                        <dd class="mt-1 font-semibold text-slate-700">Room 214 · Ms. Nakamura</dd>
+                    </div>
+                    <div>
+                        <dt class="text-xs font-bold uppercase tracking-wide text-slate-400">Advisor</dt>
+                        <dd class="mt-1 font-semibold text-slate-700">Dr. Patel · Honors Physics</dd>
+                    </div>
+                    <div>
+                        <dt class="text-xs font-bold uppercase tracking-wide text-slate-400">Location</dt>
+                        <dd class="mt-1 font-semibold text-slate-700">Portland, Oregon</dd>
+                    </div>
+                    <div>
+                        <dt class="text-xs font-bold uppercase tracking-wide text-slate-400">Languages</dt>
+                        <dd class="mt-1 font-semibold text-slate-700">English, Mandarin (conversational)</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- Two-column: Classes + Clubs on desktop -->
+            <div class="mb-8 grid gap-8 sm:mb-10 lg:grid-cols-2">
+
+                <!-- Classes & Grades -->
+                <section class="rounded-2xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100 sm:px-8">
+                    <h2 class="mb-5 flex items-center gap-2 text-xl font-bold text-brand-blue sm:text-2xl">
+                        <span class="inline-block h-2 w-2 rounded-full bg-brand-blue"></span>
+                        Classes &amp; Grades
+                    </h2>
+                    <div class="space-y-3">
+                        <div
+                            class="flex items-center justify-between rounded-xl border border-slate-100 bg-slate-50 px-4 py-3.5">
+                            <div>
+                                <p class="font-semibold text-slate-800">AP Computer Science</p>
+                                <p class="text-sm text-slate-500">Period 2 · Mr. Rivera</p>
+                            </div>
+                            <span
+                                class="rounded-full bg-brand-blue-light px-3 py-1 text-sm font-bold text-brand-blue">A</span>
+                        </div>
+                        <div
+                            class="flex items-center justify-between rounded-xl border border-slate-100 bg-slate-50 px-4 py-3.5">
+                            <div>
+                                <p class="font-semibold text-slate-800">Honors Physics</p>
+                                <p class="text-sm text-slate-500">Period 4 · Dr. Patel</p>
+                            </div>
+                            <span
+                                class="rounded-full bg-brand-blue-light px-3 py-1 text-sm font-bold text-brand-blue">A-</span>
+                        </div>
+                        <div
+                            class="flex items-center justify-between rounded-xl border border-slate-100 bg-slate-50 px-4 py-3.5">
+                            <div>
+                                <p class="font-semibold text-slate-800">AP Calculus AB</p>
+                                <p class="text-sm text-slate-500">Period 5 · Ms. Foster</p>
+                            </div>
+                            <span
+                                class="rounded-full bg-brand-blue-light px-3 py-1 text-sm font-bold text-brand-blue">A</span>
+                        </div>
+                        <div
+                            class="flex items-center justify-between rounded-xl border border-slate-100 bg-slate-50 px-4 py-3.5">
+                            <div>
+                                <p class="font-semibold text-slate-800">English Literature</p>
+                                <p class="text-sm text-slate-500">Period 6 · Ms. Thompson</p>
+                            </div>
+                            <span
+                                class="rounded-full bg-brand-orange-light px-3 py-1 text-sm font-bold text-brand-orange">B+</span>
+                        </div>
+                        <div
+                            class="flex items-center justify-between rounded-xl border border-slate-100 bg-slate-50 px-4 py-3.5">
+                            <div>
+                                <p class="font-semibold text-slate-800">World History</p>
+                                <p class="text-sm text-slate-500">Period 7 · Mr. Garcia</p>
+                            </div>
+                            <span
+                                class="rounded-full bg-brand-blue-light px-3 py-1 text-sm font-bold text-brand-blue">A</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Clubs & Activities -->
+                <section class="rounded-2xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100 sm:px-8">
+                    <h2 class="mb-5 flex items-center gap-2 text-xl font-bold text-brand-blue sm:text-2xl">
+                        <span class="inline-block h-2 w-2 rounded-full bg-brand-orange"></span>
+                        Clubs &amp; Activities
+                    </h2>
+                    <ul class="space-y-4">
+                        <li class="flex gap-4 rounded-xl border border-slate-100 bg-slate-50 px-4 py-4">
+                            <span class="text-2xl" aria-hidden="true">🔧</span>
+                            <div>
+                                <p class="font-semibold text-slate-800">Engineering Club</p>
+                                <p class="text-sm text-slate-500">President · Tue &amp; Thu after school</p>
+                                <p class="mt-1 text-sm text-slate-600">Leading the team building a competition robot
+                                    for state finals.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4 rounded-xl border border-slate-100 bg-slate-50 px-4 py-4">
+                            <span class="text-2xl" aria-hidden="true">♟️</span>
+                            <div>
+                                <p class="font-semibold text-slate-800">Chess Team</p>
+                                <p class="text-sm text-slate-500">Captain · Wed lunch &amp; Sat tournaments</p>
+                                <p class="mt-1 text-sm text-slate-600">Ranked #3 in the district; loves teaching
+                                    openings to freshmen.</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4 rounded-xl border border-slate-100 bg-slate-50 px-4 py-4">
+                            <span class="text-2xl" aria-hidden="true">🔬</span>
+                            <div>
+                                <p class="font-semibold text-slate-800">Science Olympiad</p>
+                                <p class="text-sm text-slate-500">Member · Events: Codebusters &amp; Detector Building
+                                </p>
+                                <p class="mt-1 text-sm text-slate-600">Placed 2nd at regionals in Detector Building.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4 rounded-xl border border-slate-100 bg-slate-50 px-4 py-4">
+                            <span class="text-2xl" aria-hidden="true">🎵</span>
+                            <div>
+                                <p class="font-semibold text-slate-800">Jazz Band</p>
+                                <p class="text-sm text-slate-500">Guitar · Mon &amp; Fri rehearsals</p>
+                                <p class="mt-1 text-sm text-slate-600">Performed at the winter concert and spring
+                                    festival.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Achievements -->
+            <section class="mb-8 rounded-2xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100 sm:mb-10 sm:px-10 sm:py-10">
+                <h2 class="mb-5 flex items-center gap-2 text-xl font-bold text-brand-blue sm:text-2xl">
+                    <span class="inline-block h-2 w-2 rounded-full bg-brand-orange"></span>
+                    Achievements &amp; Awards
+                </h2>
+                <div class="grid gap-4 sm:grid-cols-2">
+                    <article
+                        class="rounded-xl border-l-4 border-brand-blue bg-brand-blue-light px-5 py-5 sm:px-6">
+                        <p class="text-xs font-bold uppercase tracking-wide text-brand-blue">2025 · Regional</p>
+                        <p class="mt-1 text-lg font-bold text-slate-800">Science &amp; Innovation Fair — 1st Place</p>
+                        <p class="mt-2 text-sm leading-relaxed text-slate-600">Solar-powered water filtration prototype.
+                            Presented findings to a panel of university judges.</p>
+                    </article>
+                    <article
+                        class="rounded-xl border-l-4 border-brand-orange bg-brand-orange-light px-5 py-5 sm:px-6">
+                        <p class="text-xs font-bold uppercase tracking-wide text-brand-orange">2025 · School</p>
+                        <p class="mt-1 text-lg font-bold text-slate-800">Outstanding STEM Student Award</p>
+                        <p class="mt-2 text-sm leading-relaxed text-slate-600">Recognized for leadership in engineering
+                            club and academic excellence in math &amp; science.</p>
+                    </article>
+                    <article
+                        class="rounded-xl border-l-4 border-brand-orange bg-brand-orange-light px-5 py-5 sm:px-6">
+                        <p class="text-xs font-bold uppercase tracking-wide text-brand-orange">2024 · District</p>
+                        <p class="mt-1 text-lg font-bold text-slate-800">Chess Tournament — Top 3</p>
+                        <p class="mt-2 text-sm leading-relaxed text-slate-600">Finished 3rd out of 48 players at the
+                            Portland district open.</p>
+                    </article>
+                    <article
+                        class="rounded-xl border-l-4 border-brand-blue bg-brand-blue-light px-5 py-5 sm:px-6">
+                        <p class="text-xs font-bold uppercase tracking-wide text-brand-blue">2024 · National</p>
+                        <p class="mt-1 text-lg font-bold text-slate-800">AP Scholar with Honor</p>
+                        <p class="mt-2 text-sm leading-relaxed text-slate-600">Scored 4+ on three AP exams including
+                            Computer Science Principles and US History.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <section class="mb-8 rounded-2xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100 sm:mb-10 sm:px-10 sm:py-10">
+                <h2 class="mb-5 flex items-center gap-2 text-xl font-bold text-brand-blue sm:text-2xl">
+                    <span class="inline-block h-2 w-2 rounded-full bg-brand-blue"></span>
+                    Skills &amp; Interests
+                </h2>
+                <div class="flex flex-wrap gap-2">
+                    <span class="rounded-full bg-brand-blue-light px-4 py-2 text-sm font-semibold text-brand-blue">Python</span>
+                    <span class="rounded-full bg-brand-orange-light px-4 py-2 text-sm font-semibold text-brand-orange">Java</span>
+                    <span class="rounded-full bg-brand-blue-light px-4 py-2 text-sm font-semibold text-brand-blue">Arduino</span>
+                    <span class="rounded-full bg-brand-orange-light px-4 py-2 text-sm font-semibold text-brand-orange">3D Printing</span>
+                    <span class="rounded-full bg-brand-blue-light px-4 py-2 text-sm font-semibold text-brand-blue">CAD Design</span>
+                    <span class="rounded-full bg-brand-orange-light px-4 py-2 text-sm font-semibold text-brand-orange">Chess Strategy</span>
+                    <span class="rounded-full bg-brand-blue-light px-4 py-2 text-sm font-semibold text-brand-blue">Public Speaking</span>
+                    <span class="rounded-full bg-brand-orange-light px-4 py-2 text-sm font-semibold text-brand-orange">Guitar</span>
+                    <span class="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-600">Photography</span>
+                </div>
+            </section>
+
+            <!-- Favorite Things -->
+            <section class="mb-8 rounded-2xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100 sm:mb-10 sm:px-10 sm:py-10">
+                <h2 class="mb-5 flex items-center gap-2 text-xl font-bold text-brand-blue sm:text-2xl">
+                    <span class="inline-block h-2 w-2 rounded-full bg-brand-orange"></span>
+                    Three Favorite Things
+                </h2>
+                <ul class="grid gap-3 sm:grid-cols-3">
+                    <li
+                        class="flex flex-col rounded-xl border border-brand-orange/20 bg-brand-orange-light px-5 py-5">
+                        <span class="text-3xl" aria-hidden="true">🎮</span>
+                        <p class="mt-3 font-semibold text-slate-800">Indie Video Games</p>
+                        <p class="mt-1 text-sm leading-relaxed text-slate-600">Puzzle and story-driven games like
+                            Celeste and Hollow Knight.</p>
+                    </li>
+                    <li
+                        class="flex flex-col rounded-xl border border-brand-blue/20 bg-brand-blue-light px-5 py-5">
+                        <span class="text-3xl" aria-hidden="true">🍜</span>
+                        <p class="mt-3 font-semibold text-slate-800">Ramen</p>
+                        <p class="mt-1 text-sm leading-relaxed text-slate-600">Tonkotsu is my go-to — I rate every bowl
+                            out of 10.</p>
+                    </li>
+                    <li
+                        class="flex flex-col rounded-xl border border-brand-orange/20 bg-brand-orange-light px-5 py-5">
+                        <span class="text-3xl" aria-hidden="true">🎸</span>
+                        <p class="mt-3 font-semibold text-slate-800">Playing Guitar</p>
+                        <p class="mt-1 text-sm leading-relaxed text-slate-600">Self-taught since 8th grade. Learning
+                            fingerstyle covers now.</p>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Goals + Fun Fact side by side on desktop -->
+            <div class="mb-8 grid gap-8 sm:mb-10 lg:grid-cols-2">
+
+                <section class="rounded-2xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-100 sm:px-8">
+                    <h2 class="mb-4 flex items-center gap-2 text-xl font-bold text-brand-blue sm:text-2xl">
+                        <span class="inline-block h-2 w-2 rounded-full bg-brand-blue"></span>
+                        Goals This Year
+                    </h2>
+                    <ol class="space-y-3">
+                        <li class="flex gap-3 text-slate-600">
+                            <span
+                                class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-blue text-xs font-bold text-white">1</span>
+                            <span class="text-sm leading-relaxed sm:text-base">Qualify for the state robotics
+                                championship with the engineering club.</span>
+                        </li>
+                        <li class="flex gap-3 text-slate-600">
+                            <span
+                                class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-orange text-xs font-bold text-white">2</span>
+                            <span class="text-sm leading-relaxed sm:text-base">Raise my English grade to an A by
+                                improving essay structure.</span>
+                        </li>
+                        <li class="flex gap-3 text-slate-600">
+                            <span
+                                class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-blue text-xs font-bold text-white">3</span>
+                            <span class="text-sm leading-relaxed sm:text-base">Apply to summer programs at Oregon State
+                                and UW for engineering.</span>
+                        </li>
+                    </ol>
+                </section>
+
+                <section
+                    class="rounded-2xl bg-gradient-to-br from-brand-blue to-blue-700 px-6 py-8 text-white sm:px-8">
+                    <div class="flex items-start gap-4">
+                        <span class="text-3xl sm:text-4xl" aria-hidden="true">💡</span>
+                        <div>
+                            <h2 class="mb-3 text-xl font-bold sm:text-2xl">Fun Fact</h2>
+                            <p class="text-base leading-relaxed text-blue-100 sm:text-lg">
+                                Alex once built a working mini weather station from spare parts in the garage — and it
+                                actually predicted rain better than the phone app for a whole week!
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Contact -->
+            <section class="rounded-2xl bg-white px-6 py-8 text-center shadow-sm ring-1 ring-slate-100 sm:px-10 sm:py-10">
+                <h2 class="mb-2 text-xl font-bold text-brand-blue sm:text-2xl">Get in Touch</h2>
+                <p class="mb-6 text-sm text-slate-500 sm:text-base">Collaborating on a project or want to talk chess?
+                </p>
+                <div class="flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-6">
+                    <a href="mailto:alex.chen@lincolnhs.edu"
+                        class="inline-flex items-center gap-2 rounded-full bg-brand-blue px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700">
+                        alex.chen@lincolnhs.edu
+                    </a>
+                    <span class="hidden text-slate-300 sm:inline">·</span>
+                    <p class="text-sm font-semibold text-slate-600">Student ID: LH-2027-0842</p>
+                </div>
+            </section>
+
+            <footer class="mt-10 text-center text-sm text-slate-400 sm:mt-12">
+                Lincoln High School · 1234 Maple Avenue, Portland OR · Spring semester 2026
+            </footer>
+
+        </div>
+    </main>
+
+</body>
+
+</html>
